@@ -1,0 +1,14 @@
+/home/agg51/projects/GuessingGame/bin/Debug/net10.0/GuessingGame
+/home/agg51/projects/GuessingGame/bin/Debug/net10.0/GuessingGame.deps.json
+/home/agg51/projects/GuessingGame/bin/Debug/net10.0/GuessingGame.runtimeconfig.json
+/home/agg51/projects/GuessingGame/bin/Debug/net10.0/GuessingGame.dll
+/home/agg51/projects/GuessingGame/bin/Debug/net10.0/GuessingGame.pdb
+/home/agg51/projects/GuessingGame/obj/Debug/net10.0/GuessingGame.GeneratedMSBuildEditorConfig.editorconfig
+/home/agg51/projects/GuessingGame/obj/Debug/net10.0/GuessingGame.AssemblyInfoInputs.cache
+/home/agg51/projects/GuessingGame/obj/Debug/net10.0/GuessingGame.AssemblyInfo.cs
+/home/agg51/projects/GuessingGame/obj/Debug/net10.0/GuessingGame.csproj.CoreCompileInputs.cache
+/home/agg51/projects/GuessingGame/obj/Debug/net10.0/GuessingGame.dll
+/home/agg51/projects/GuessingGame/obj/Debug/net10.0/refint/GuessingGame.dll
+/home/agg51/projects/GuessingGame/obj/Debug/net10.0/GuessingGame.pdb
+/home/agg51/projects/GuessingGame/obj/Debug/net10.0/GuessingGame.genruntimeconfig.cache
+/home/agg51/projects/GuessingGame/obj/Debug/net10.0/ref/GuessingGame.dll
